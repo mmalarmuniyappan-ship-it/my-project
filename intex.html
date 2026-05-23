@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        box-sizing: border-box;
+    }
+    body{
+        height: 100vh;
+        display: flex;
+        background-color: cadetblue;
+        justify-content: center;
+        align-items: center;
+    }
+    h1{
+        margin: 10px;
+        text-align: center;
+    }
+    .formbox{ 
+        width: 300px;
+        background-color: darkgoldenrod;
+        padding:20px;
+        border-radius: 10px;
+    }
+
+    .from,input{
+        width: 100%;
+        padding: 10px;
+        margin: 10px;
+        border: 1px solid black;
+        border-radius: 10px;
+    }
+    .frombox,button{
+        background-color:blue;
+        margin-top: 20px;
+        padding: 5px;
+        color: black;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .formbox button:hover{
+        background-color: chartreuse;
+        color:black; 
+    }
+
+    .formbox,input:focus{
+        border-color: rgb(195, 45, 45);
+        outline: none;
+    }
+</style>
+<body>
+    <div class="formbox">
+        <h1>Register form</h1>
+        <form>
+         <label for="name">name:</label>
+         <input type="text"> 
+
+         <label for="DOB">DOB:</label>
+         <input type="text">
+
+         <label for="password">password:</label>
+         <input type="text">
+
+        <button>sumbit</button>
+        </form>
+    </div>
+</body>
+</html>
